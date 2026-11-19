@@ -8,6 +8,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 4233593851667413391, guid: 52d733d87a53745d99a83c9efa8353da, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -8.5
+      objectReference: {fileID: 0}
     - target: {fileID: 4344457222481180247, guid: 52d733d87a53745d99a83c9efa8353da, type: 3}
       propertyPath: m_Name
       value: CameraFixedAngle

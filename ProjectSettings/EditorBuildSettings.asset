@@ -12,6 +12,15 @@ EditorBuildSettings:
     path: Assets/Scenes/Beginning of game.unity
     guid: ed394cbcb818349338bb42c0b6fd7a20
   - enabled: 1
+    path: Assets/Scenes/UiScenes/Cutscenes/Cutscene1.unity
+    guid: 989ccc9b85cfc474187a1034da6f8baf
+  - enabled: 1
+    path: Assets/Scenes/previllage.unity
+    guid: abf619ff12c404b4c93e1a35771545aa
+  - enabled: 1
+    path: Assets/Scenes/House1.unity
+    guid: 54bd244e945f76b429acdba26cf2bda9
+  - enabled: 1
     path: Assets/Scenes/village challenges.unity
     guid: 2d3e68b2c19cd864da5e20a5a1e4b835
   - enabled: 1
